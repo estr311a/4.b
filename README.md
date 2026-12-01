@@ -10,7 +10,7 @@ Poniżej klasyfikuję rodzaj każdego zdania i wskazuję właściwe miejsce; zda
 
 1. **Metoda nie może być dłuższa niż dwadzieścia linii.** To reguła organizacji kodu.
 2. **Nie zmieniaj plików, o które nie było prośby.** To reguła pracy agenta nad repozytorium.
-3. **Wszystkie pliki w UTF-8.** Jako ogólna konwencja dla plików projektu należy do reguł; wymagania dotyczące konkretnego pliku z danymi należałoby wpisać do specyfikacji.
+3. **Wszystkie pliki w UTF-8.** To ogólna konwencja dotycząca plików projektu, więc należy do reguł.
 
 ### Specyfikacja
 
